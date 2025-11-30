@@ -1,0 +1,83 @@
+.timerContainer {
+    align-self: flex-end;
+
+    width: fit-content;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 0rem 1.25rem;
+    border-radius: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    height: 50px;
+}
+
+.timerContainer p {
+    margin: 0;
+    color: white;
+    font-weight: 700;
+    font-size: 1.25rem;
+    font-family: 'Inter', sans-serif;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.05em;
+
+}
+
+/* Hover effect */
+.timerContainer:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Warning state when time is low (optional, can be used with a class) */
+.timerWarning {
+    background: rgba(239, 68, 68, 0.3);
+    border-color: rgba(239, 68, 68, 0.5);
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .timerContainer {
+        top: 1rem;
+        right: 1rem;
+        padding: 0.5rem 1rem;
+        border-radius: 0.75rem;
+    }
+
+    .timerContainer p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .timerContainer {
+        top: 0.75rem;
+        right: 0.75rem;
+        padding: 0.375rem 0.75rem;
+    }
+
+    .timerContainer p {
+        font-size: 0.875rem;
+    }
+}

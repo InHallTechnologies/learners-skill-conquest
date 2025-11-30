@@ -1,0 +1,36 @@
+"use client";
+import React from "react";
+import Styles from "./TypeTrueAndFalse.module.css";
+import { Button, FormControlLabel, Radio, RadioGroup } from "@mui/material";
+import { ArrowRight } from "lucide-react";
+import Timer from "@/components/Timer/Timer.component";
+
+const TypeTrueAndFalse = ({ onClick, topic, question }) => {
+    const [selectedOption, setSelectedOption] = React.useState(null);
+    const timeTakeRef = React.useRef(null)
+
+    const getTimeTaken = (time) => {
+        timeTakeRef.current = time
+    }
+    return (
+        <div className={Styles.quizContainer}>
+            <div className={Styles.questionContainer}>
+                <Timer question={question} timerFinished={(time) => onClick(selectedOption, time)} getTimeTaken={getTimeTaken} />
+                <p style={{ opacity: 0.5 }}>{topic}</p>
+                <h3 className={Styles.question}>{question}</h3>
+            </div>
+
+            <RadioGroup className={Styles.optionContainer} onChange={(e) => setSelectedOption(e.target.value)} value={selectedOption}>
+                <FormControlLabel value="true" label="True" control={<Radio />} />
+                <FormControlLabel value="false" label="False" control={<Radio />} />
+            </RadioGroup>
+
+            <div className={Styles.nextButtonContainer}>
+                <Button onClick={() => onClick(selectedOption, timeTakeRef.current)} size="large" endIcon={<ArrowRight />}>Next</Button>
+            </div>
+        </div>
+    )
+}
+
+
+export default TypeTrueAndFalse;
