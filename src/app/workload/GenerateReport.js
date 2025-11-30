@@ -1,4 +1,4 @@
-function analyzeResponses(responses) {
+function analyzeResponses(responses, grade) {
     const result = {
         summary: {
             totalQuestions: 0,
@@ -120,7 +120,13 @@ function analyzeResponses(responses) {
         // Improvement feedback (only if there are wrong answers)
         if (t.wrongCount > 0) {
             if (topic === "Number Series") {
-                t.improvementFeedback = "Work more on understanding the order of numbers, especially ‘before’ and ‘after’ numbers. Practice counting forwards and backwards from different starting points.";
+                if (["Grade 1", "Grade 2", "Grade 3"].includes(grade)) {
+                    t.improvementFeedback = "Work more on understanding the order of numbers, especially ‘before’ and ‘after’ numbers. Practice counting forwards and backwards from different starting points.";
+                } else if (["Grade 4", "Grade 5", "Grade 6"].includes(grade)) {
+                    t.improvementFeedback = "Focus on identifying patterns like skip counting, multiplication, or division in the series. Practice with larger numbers.";
+                } else {
+                    t.improvementFeedback = "Analyze complex patterns involving multiple operations (e.g., n^2 + 1, Fibonacci). Practice algebraic sequences.";
+                }
             } else {
                 t.improvementFeedback = `You need some improvement in ${topic}. Review the core concepts and solve a few guided practice problems.`;
             }
@@ -129,24 +135,42 @@ function analyzeResponses(responses) {
         }
     });
 
-    // Step 4: Learning plan summary (based on overall accuracy)
+    // Step 4: Learning plan summary (based on overall accuracy and grade)
     const acc = result.summary.accuracyPercent;
     let plan = "";
 
+    const isPrimary = ["Grade 1", "Grade 2", "Grade 3", "Grade 4", "Grade 5"].includes(grade);
+
     if (acc === 100) {
         plan += "Excellent work! You answered all the attempted questions correctly. 🎉\n\n";
-        plan += "- Continue practicing slightly more challenging number series problems.\n";
-        plan += "- Try mixed questions: ‘before’, ‘after’, and ‘between’ numbers.\n";
-        plan += "- Introduce timed quizzes to maintain your speed and accuracy.";
+        if (isPrimary) {
+            plan += "- Continue practicing slightly more challenging number series problems.\n";
+            plan += "- Try mixed questions: ‘before’, ‘after’, and ‘between’ numbers.\n";
+            plan += "- Introduce timed quizzes to maintain your speed and accuracy.";
+        } else {
+            plan += "- Challenge yourself with advanced sequences and series problems.\n";
+            plan += "- Explore competitive exam level questions (Olympiad, NTSE).\n";
+            plan += "- Focus on speed and accuracy under time constraints.";
+        }
     } else if (acc >= 70) {
         plan += "Good job! You have a strong foundation but there is still room to improve.\n\n";
         plan += "- Revise the mistakes you made and understand why the correct answer is different.\n";
-        plan += "- Practice 10–15 more questions on ‘before’ and ‘after’ numbers daily.\n";
-        plan += "- Mix very easy and slightly tricky questions to build confidence and speed.";
+        if (isPrimary) {
+            plan += "- Practice 10–15 more questions on ‘before’ and ‘after’ numbers daily.\n";
+            plan += "- Mix very easy and slightly tricky questions to build confidence and speed.";
+        } else {
+            plan += "- Practice identifying different types of progressions (AP, GP).\n";
+            plan += "- Solve problems involving squares, cubes, and prime numbers.";
+        }
     } else if (acc > 0) {
         plan += "You’ve made a start, and this is a good step. Now let’s focus on building your basics.\n\n";
-        plan += "- Start with simple counting: say and write numbers from 1 to 100.\n";
-        plan += "- Practice questions like ‘number before’ and ‘number after’ using a number line or chart.\n";
+        if (isPrimary) {
+            plan += "- Start with simple counting: say and write numbers from 1 to 100.\n";
+            plan += "- Practice questions like ‘number before’ and ‘number after’ using a number line or chart.\n";
+        } else {
+            plan += "- Review the basic rules of arithmetic progressions and number patterns.\n";
+            plan += "- Practice finding the difference between consecutive terms.\n";
+        }
         plan += "- Re-attempt the questions you got wrong and discuss them with a teacher/mentor if needed.";
     } else {
         plan += "No questions were answered yet, so we can’t judge your level.\n\n";

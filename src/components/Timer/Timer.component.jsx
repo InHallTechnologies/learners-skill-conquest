@@ -23,7 +23,7 @@ const Timer = ({ timerFinished, question, getTimeTaken }) => {
     }, [time]);
 
     React.useEffect(() => {
-        setTime(10)
+        setTime(MAX_TIME)
     }, [question])
 
     return (

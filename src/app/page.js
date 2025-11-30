@@ -1,7 +1,7 @@
 "use client";
 import Navigation from "@/components/Navigation/Navigation.component";
 import Styles from "./page.module.css";
-import { Button } from "@mui/material";
+import { Button, CircularProgress } from "@mui/material";
 import { Award, Clock, Contact, ArrowRight, Target } from "lucide-react";
 import dynamic from "next/dynamic";
 const LandingIllustration = dynamic(() => import("@/components/LottieAnimations/Landing/Landing.component"), { ssr: false });
@@ -11,6 +11,9 @@ import CustomModal from "@/components/CustomModal/CustomModal.component";
 import { useRouter } from "next/navigation";
 import { useContext, useState } from "react";
 import { QuizSessionContext } from "./context/QuizSessionContext";
+import { get, ref, set } from "firebase/database";
+import { firebaseDatabase } from "@/backend/firebaseHandler";
+import { toast } from "react-toastify";
 
 
 const Home = () => {
@@ -25,9 +28,10 @@ const Home = () => {
     grade: ""
   })
   const [quizContext, setQuizContext] = useContext(QuizSessionContext);
+  const [loading, setLoading] = useState(false);
 
 
-  const startAssessment = () => {
+  const startAssessment = async () => {
     if (!userInput.name || !userInput.email || !userInput.phoneNumber || !userInput.schoolName || !userInput.city || !userInput.grade) {
       alert("Please fill all the fields");
       return;
@@ -38,9 +42,31 @@ const Home = () => {
       return;
     }
 
-    console.log(userInput)
-    setQuizContext({ userDetails: userInput, questionPaper: null })
-    router.push("/quiz");
+    if (userInput.phoneNumber.length !== 10) {
+      alert("Please enter a 10 digit phone number");
+      return;
+    }
+
+    try {
+      setLoading(true);
+      const registrationRef = ref(firebaseDatabase, `NMD_2025/Registrations/${userInput.phoneNumber.trim()}`);
+      const registrations = await get(registrationRef);
+      if (registrations.exists()) {
+        alert("You have already registered");
+        return;
+      } else {
+        setQuizContext({ userDetails: userInput, questionPaper: null });
+        set(registrationRef, userInput);
+        router.push("/quiz");
+      }
+    } catch (error) {
+      toast.error("Something went wrong");
+      console.log(error);
+    } finally {
+      setLoading(false);
+    }
+
+
   }
 
   return (
@@ -80,7 +106,7 @@ const Home = () => {
 
                 <div className={Styles.modalRegistrationInputContainer}>
                   <p className={Styles.modalRegistrationLabel}>Phone Number</p>
-                  <input value={userInput.phoneNumber} onChange={(e) => setUserInput({ ...userInput, phoneNumber: e.target.value })} className={Styles.modalRegistrationInput} placeholder="+91 " />
+                  <input value={userInput.phoneNumber} onChange={(e) => setUserInput({ ...userInput, phoneNumber: e.target.value })} className={Styles.modalRegistrationInput} placeholder="10 digit phone number " />
                 </div>
 
                 <div className={Styles.modalRegistrationInputContainer}>
@@ -108,7 +134,10 @@ const Home = () => {
                   </select>
                 </div>
 
-                <button className={Styles.modalRegistrationButton} type="submit">Start Now</button>
+                <button disabled={loading} className={Styles.modalRegistrationButton} type="submit">
+                  Start Now
+                  {loading && <CircularProgress size={20} />}
+                </button>
               </form>
             </div>
           }>

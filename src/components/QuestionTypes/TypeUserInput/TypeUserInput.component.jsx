@@ -30,7 +30,7 @@ const TypeUserInput = ({ onClick, topic, question }) => {
             <div className={Styles.questionContainer}>
                 <Timer question={question} getTimeTaken={getTimeTaken} timerFinished={(time) => onClick(inputValue, time)} />
                 <p style={{ opacity: 0.5 }}>{topic}</p>
-                <h3 className={Styles.question}>{question}</h3>
+                <h3 className={Styles.question} dangerouslySetInnerHTML={{ __html: question }}></h3>
             </div>
 
             <div className={Styles.optionContainer}>

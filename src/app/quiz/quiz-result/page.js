@@ -1,17 +1,41 @@
 "use client";
-import React, { useContext } from "react";
+import React, { useContext, useEffect } from "react";
 import Styles from "./QuizResult.module.css";
 import Navigation from "@/components/Navigation/Navigation.component";
 import { CheckCircle, XCircle, HelpCircle, Clock, Target, BookOpen, TrendingUp } from "lucide-react";
 import { QuizSessionContext } from "../../context/QuizSessionContext";
 import analyzeResponses from "@/app/workload/GenerateReport";
 import Footer from "@/components/Footer/Footer.component";
-
+import { ref, set } from "firebase/database";
+import { firebaseDatabase } from "@/backend/firebaseHandler";
+import { useRouter } from "next/navigation";
 const QuizResult = () => {
 
     const [quizSession, setQuizSession] = useContext(QuizSessionContext);
-    const { summary, topicFeedback, perQuestionReport, learningPlanSummary } = analyzeResponses(quizSession.questionPaper);
+    const router = useRouter();
+    const { summary, topicFeedback, perQuestionReport, learningPlanSummary } = analyzeResponses(quizSession?.questionPaper, quizSession?.userDetails?.grade);
     const notAttempted = summary.totalQuestions - summary.attempted;
+
+
+    useEffect(() => {
+        if (!quizSession?.questionPaper) {
+            return;
+        }
+        const reportRef = ref(firebaseDatabase, `NMD_2025/Reports/${quizSession?.userDetails?.phoneNumber}`);
+        set(reportRef, {
+            summary,
+            generalFeedbackStringified: JSON.stringify({
+                topicFeedback,
+                perQuestionReport,
+                learningPlanSummary,
+            }),
+            timestamp: new Date().toISOString(),
+        }).then(() => {
+            console.log("Report saved successfully");
+        }).catch((error) => {
+            console.error("Error saving report:", error);
+        });
+    }, [quizSession.questionPaper]);
 
     const parseLearningPlan = (text) => {
         const parts = text.split("Time Tip:");
@@ -34,9 +58,16 @@ const QuizResult = () => {
 
                 <header className={Styles.header}>
                     <div className={Styles.headerContent}>
+                        <div className={Styles.userDetails}>
+                            <span>{quizSession?.userDetails?.name}</span>
+                            <span>|</span>
+                            <span>{quizSession?.userDetails?.grade}</span>
+                            <span>|</span>
+                            <span>{quizSession?.userDetails?.phoneNumber}</span>
+                        </div>
                         <h1 className={Styles.title}>Math Skill Report – Number Series</h1>
                         <p className={Styles.subtitle}>
-                            Your accuracy: <span className={Styles.highlight}>{summary.accuracyPercent}%</span> ({summary.correct} correct out of {summary.attempted} attempted)
+                            {summary.correct} correct out of {summary.attempted} attempted
                         </p>
                         <div className={Styles.badges}>
                             <span className={Styles.badge}>Total Questions: {summary.totalQuestions}</span>
@@ -162,17 +193,18 @@ const QuizResult = () => {
                             <div className={Styles.learningSection}>
                                 <h4 className={Styles.learningSubTitle}>Next Steps</h4>
                                 <ul className={Styles.learningList}>
-                                    <li>Start with simple counting: say and write numbers from 1 to 100.</li>
-                                    <li>Practice questions like ‘number before’ and ‘number after’ using a number line or chart.</li>
-                                    <li>Re-attempt the questions you got wrong and discuss them with a teacher/mentor if needed.</li>
+                                    {learningPlan.steps.map((step, index) => (
+                                        <li key={index}>{step}</li>
+                                    ))}
                                 </ul>
                             </div>
 
                             <div className={Styles.learningSection}>
                                 <h4 className={Styles.learningSubTitle}>Time Tip</h4>
                                 <ul className={Styles.learningList}>
-                                    <li>For questions you know well, try to reduce the time taken gradually.</li>
-                                    <li>If a question feels confusing, it’s okay to take a bit longer and think calmly rather than guessing.</li>
+                                    {learningPlan.timeTips.map((tip, index) => (
+                                        <li key={index}>{tip}</li>
+                                    ))}
                                 </ul>
                             </div>
                         </div>

@@ -31,6 +31,17 @@
     flex: 1;
 }
 
+.userDetails {
+    font-size: 0.95rem;
+    color: #64748b;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
 .title {
     font-size: 2rem;
     font-weight: 700;
@@ -475,6 +486,10 @@
         flex-direction: column;
         text-align: center;
         gap: 1.5rem;
+    }
+
+    .userDetails {
+        justify-content: center;
     }
 
     .badges {

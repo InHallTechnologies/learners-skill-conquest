@@ -593,15 +593,26 @@
     font-family: 'Inter', sans-serif;
     box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2);
     margin-top: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
 }
 
-.modalRegistrationButton:hover {
+.modalRegistrationButton:hover:not(:disabled) {
     transform: translateY(-2px);
     box-shadow: 0 10px 20px -5px rgba(37, 99, 235, 0.4);
 }
 
-.modalRegistrationButton:active {
+.modalRegistrationButton:active:not(:disabled) {
     transform: translateY(0);
+}
+
+.modalRegistrationButton:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
 }
 
 /* Mobile Responsive */
