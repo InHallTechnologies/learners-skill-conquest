@@ -2,344 +2,224 @@ export default {
     "q1": [
         {
             "type": "mcq",
-            "question": "What is 131 + 27 - 25?",
+            "question": "What is 245 + 128 - 97?",
             "topic": "Number System",
             "questionId": "q1",
             "options": [
-                {
-                    "value": "128",
-                    "label": "128"
-                },
-                {
-                    "value": "134",
-                    "label": "134"
-                },
-                {
-                    "value": "133",
-                    "label": "133"
-                },
-                {
-                    "value": "132",
-                    "label": "132"
-                }
+            { "value": "276", "label": "276" },
+            { "value": "278", "label": "278" },
+            { "value": "274", "label": "274" },
+            { "value": "275", "label": "275" }
             ],
-            "answer": "133",
+            "answer": "276",
             "userAnswer": null
         },
         {
             "type": "mcq",
-            "question": "What is 136 + 67 - 25?",
+            "question": "What is 312 + 167 - 129?",
             "topic": "Number System",
-            "questionId": "q1",
+            "questionId": "q2",
             "options": [
-                {
-                    "value": "181",
-                    "label": "181"
-                },
-                {
-                    "value": "175",
-                    "label": "175"
-                },
-                {
-                    "value": "173",
-                    "label": "173"
-                },
-                {
-                    "value": "178",
-                    "label": "178"
-                }
+            { "value": "348", "label": "348" },
+            { "value": "350", "label": "350" },
+            { "value": "352", "label": "352" },
+            { "value": "346", "label": "346" }
             ],
-            "answer": "178",
+            "answer": "350",
             "userAnswer": null
         },
         {
             "type": "mcq",
-            "question": "What is 79 + 52 - 25?",
+            "question": "What is 489 + 76 - 158?",
             "topic": "Number System",
-            "questionId": "q1",
+            "questionId": "q3",
             "options": [
-                {
-                    "value": "106",
-                    "label": "106"
-                },
-                {
-                    "value": "101",
-                    "label": "101"
-                },
-                {
-                    "value": "105",
-                    "label": "105"
-                },
-                {
-                    "value": "109",
-                    "label": "109"
-                }
+            { "value": "409", "label": "409" },
+            { "value": "407", "label": "407" },
+            { "value": "417", "label": "417" },
+            { "value": "405", "label": "405" }
             ],
-            "answer": "106",
+            "answer": "407",
             "userAnswer": null
         },
         {
             "type": "mcq",
-            "question": "What is 50 + 68 - 25?",
+            "question": "What is 526 + 89 - 213?",
             "topic": "Number System",
-            "questionId": "q1",
+            "questionId": "q4",
             "options": [
-                {
-                    "value": "95",
-                    "label": "95"
-                },
-                {
-                    "value": "96",
-                    "label": "96"
-                },
-                {
-                    "value": "93",
-                    "label": "93"
-                },
-                {
-                    "value": "91",
-                    "label": "91"
-                }
+            { "value": "402", "label": "402" },
+            { "value": "399", "label": "399" },
+            { "value": "403", "label": "403" },
+            { "value": "401", "label": "401" }
             ],
-            "answer": "93",
+            "answer": "402",
             "userAnswer": null
         },
         {
             "type": "mcq",
-            "question": "What is 147 + 41 - 25?",
+            "question": "What is 638 + 244 - 187?",
             "topic": "Number System",
-            "questionId": "q1",
+            "questionId": "q5",
             "options": [
-                {
-                    "value": "163",
-                    "label": "163"
-                },
-                {
-                    "value": "165",
-                    "label": "165"
-                },
-                {
-                    "value": "166",
-                    "label": "166"
-                },
-                {
-                    "value": "160",
-                    "label": "160"
-                }
+            { "value": "689", "label": "689" },
+            { "value": "695", "label": "695" },
+            { "value": "701", "label": "701" },
+            { "value": "705", "label": "705" }
             ],
-            "answer": "163",
+            "answer": "695",
             "userAnswer": null
         },
         {
             "type": "mcq",
-            "question": "What is 55 + 66 - 25?",
+            "question": "What is 719 + 158 - 247?",
             "topic": "Number System",
-            "questionId": "q1",
+            "questionId": "q6",
             "options": [
-                {
-                    "value": "93",
-                    "label": "93"
-                },
-                {
-                    "value": "99",
-                    "label": "99"
-                },
-                {
-                    "value": "101",
-                    "label": "101"
-                },
-                {
-                    "value": "96",
-                    "label": "96"
-                }
+            { "value": "620", "label": "620" },
+            { "value": "630", "label": "630" },
+            { "value": "628", "label": "628" },
+            { "value": "632", "label": "632" }
             ],
-            "answer": "96",
+            "answer": "630",
             "userAnswer": null
         },
         {
             "type": "mcq",
-            "question": "What is 130 + 59 - 25?",
+            "question": "What is 804 + 299 - 318?",
             "topic": "Number System",
-            "questionId": "q1",
+            "questionId": "q7",
             "options": [
-                {
-                    "value": "163",
-                    "label": "163"
-                },
-                {
-                    "value": "161",
-                    "label": "161"
-                },
-                {
-                    "value": "166",
-                    "label": "166"
-                },
-                {
-                    "value": "164",
-                    "label": "164"
-                }
+            { "value": "777", "label": "777" },
+            { "value": "785", "label": "785" },
+            { "value": "793", "label": "793" },
+            { "value": "785", "label": "785" }
             ],
-            "answer": "164",
+            "answer": "785",
             "userAnswer": null
         },
         {
             "type": "mcq",
-            "question": "What is 148 + 38 - 25?",
+            "question": "What is 956 + 137 - 428?",
             "topic": "Number System",
-            "questionId": "q1",
+            "questionId": "q8",
             "options": [
-                {
-                    "value": "161",
-                    "label": "161"
-                },
-                {
-                    "value": "160",
-                    "label": "160"
-                },
-                {
-                    "value": "158",
-                    "label": "158"
-                },
-                {
-                    "value": "164",
-                    "label": "164"
-                }
+            { "value": "663", "label": "663" },
+            { "value": "665", "label": "665" },
+            { "value": "667", "label": "667" },
+            { "value": "669", "label": "669" }
             ],
-            "answer": "161",
+            "answer": "665",
             "userAnswer": null
         },
         {
             "type": "mcq",
-            "question": "What is 70 + 43 - 25?",
+            "question": "What is 1045 + 288 - 369?",
             "topic": "Number System",
-            "questionId": "q1",
+            "questionId": "q9",
             "options": [
-                {
-                    "value": "90",
-                    "label": "90"
-                },
-                {
-                    "value": "89",
-                    "label": "89"
-                },
-                {
-                    "value": "87",
-                    "label": "87"
-                },
-                {
-                    "value": "88",
-                    "label": "88"
-                }
+            { "value": "964", "label": "964" },
+            { "value": "968", "label": "968" },
+            { "value": "970", "label": "970" },
+            { "value": "972", "label": "972" }
             ],
-            "answer": "88",
+            "answer": "964",
             "userAnswer": null
         },
         {
             "type": "mcq",
-            "question": "What is 118 + 66 - 25?",
+            "question": "What is 887 + 452 - 516?",
             "topic": "Number System",
-            "questionId": "q1",
+            "questionId": "q10",
             "options": [
-                {
-                    "value": "164",
-                    "label": "164"
-                },
-                {
-                    "value": "159",
-                    "label": "159"
-                },
-                {
-                    "value": "158",
-                    "label": "158"
-                },
-                {
-                    "value": "157",
-                    "label": "157"
-                }
+            { "value": "821", "label": "821" },
+            { "value": "823", "label": "823" },
+            { "value": "825", "label": "825" },
+            { "value": "827", "label": "827" }
             ],
-            "answer": "159",
+            "answer": "823",
             "userAnswer": null
         }
     ],
     "q2": [
         {
             "type": "userInput",
-            "question": "Add the fractions: 1/6 + 2/6",
+            "question": "Add the fractions: 7/12 + 11/18",
             "topic": "Fractions",
-            "questionId": "q2",
-            "answer": "1/2",
+            "questionId": "q1",
+            "answer": "29/18",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Add the fractions: 2/4 + 2/4",
+            "question": "Add the fractions: 13/20 + 17/30",
             "topic": "Fractions",
             "questionId": "q2",
-            "answer": "1/1",
+            "answer": "37/30",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Add the fractions: 1/6 + 2/6",
+            "question": "Add the fractions: 19/24 + 23/32",
             "topic": "Fractions",
-            "questionId": "q2",
-            "answer": "1/2",
+            "questionId": "q3",
+            "answer": "283/192",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Add the fractions: 6/9 + 4/9",
+            "question": "Add the fractions: 29/35 + 31/42",
             "topic": "Fractions",
-            "questionId": "q2",
-            "answer": "10/9",
+            "questionId": "q4",
+            "answer": "503/210",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Add the fractions: 4/8 + 6/8",
+            "question": "Add the fractions: 17/28 + 25/36",
             "topic": "Fractions",
-            "questionId": "q2",
-            "answer": "5/4",
+            "questionId": "q5",
+            "answer": "319/252",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Add the fractions: 2/8 + 3/8",
+            "question": "Add the fractions: 41/54 + 37/45",
             "topic": "Fractions",
-            "questionId": "q2",
-            "answer": "5/8",
+            "questionId": "q6",
+            "answer": "241/135",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Add the fractions: 2/5 + 3/5",
+            "question": "Add the fractions: 23/40 + 47/60",
             "topic": "Fractions",
-            "questionId": "q2",
-            "answer": "1/1",
+            "questionId": "q7",
+            "answer": "13/8",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Add the fractions: 7/9 + 7/9",
+            "question": "Add the fractions: 33/56 + 29/48",
             "topic": "Fractions",
-            "questionId": "q2",
-            "answer": "14/9",
+            "questionId": "q8",
+            "answer": "499/336",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Add the fractions: 2/6 + 2/6",
+            "question": "Add the fractions: 27/32 + 35/48",
             "topic": "Fractions",
-            "questionId": "q2",
-            "answer": "2/3",
+            "questionId": "q9",
+            "answer": "169/96",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Add the fractions: 8/9 + 2/9",
+            "question": "Add the fractions: 31/45 + 53/70",
             "topic": "Fractions",
-            "questionId": "q2",
-            "answer": "10/9",
+            "questionId": "q10",
+            "answer": "977/630",
             "userAnswer": null
         }
     ],
@@ -608,82 +488,82 @@ export default {
     "q4": [
         {
             "type": "userInput",
-            "question": "A car travels at 70 km/h for 2 hours. How many kilometers does it travel?",
+            "question": "A car travels at 60 km/h for 2.5 hours. How many kilometers does it travel?",
             "topic": "Word Problems - Time Speed Distance",
-            "questionId": "q4",
-            "answer": "140",
-            "userAnswer": null
-        },
-        {
-            "type": "userInput",
-            "question": "A car travels at 50 km/h for 3 hours. How many kilometers does it travel?",
-            "topic": "Word Problems - Time Speed Distance",
-            "questionId": "q4",
+            "questionId": "q1",
             "answer": "150",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "A car travels at 50 km/h for 2 hours. How many kilometers does it travel?",
+            "question": "A bike travels at 45 km/h for 3.5 hours. How many kilometers does it travel?",
             "topic": "Word Problems - Time Speed Distance",
-            "questionId": "q4",
-            "answer": "100",
+            "questionId": "q2",
+            "answer": "157.5",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "A car travels at 40 km/h for 4 hours. How many kilometers does it travel?",
+            "question": "A train travels 120 km in 1.5 hours. What is its speed in km/h?",
             "topic": "Word Problems - Time Speed Distance",
-            "questionId": "q4",
-            "answer": "160",
-            "userAnswer": null
-        },
-        {
-            "type": "userInput",
-            "question": "A car travels at 60 km/h for 2 hours. How many kilometers does it travel?",
-            "topic": "Word Problems - Time Speed Distance",
-            "questionId": "q4",
-            "answer": "120",
-            "userAnswer": null
-        },
-        {
-            "type": "userInput",
-            "question": "A car travels at 40 km/h for 4 hours. How many kilometers does it travel?",
-            "topic": "Word Problems - Time Speed Distance",
-            "questionId": "q4",
-            "answer": "160",
-            "userAnswer": null
-        },
-        {
-            "type": "userInput",
-            "question": "A car travels at 70 km/h for 4 hours. How many kilometers does it travel?",
-            "topic": "Word Problems - Time Speed Distance",
-            "questionId": "q4",
-            "answer": "280",
-            "userAnswer": null
-        },
-        {
-            "type": "userInput",
-            "question": "A car travels at 50 km/h for 2 hours. How many kilometers does it travel?",
-            "topic": "Word Problems - Time Speed Distance",
-            "questionId": "q4",
-            "answer": "100",
-            "userAnswer": null
-        },
-        {
-            "type": "userInput",
-            "question": "A car travels at 40 km/h for 2 hours. How many kilometers does it travel?",
-            "topic": "Word Problems - Time Speed Distance",
-            "questionId": "q4",
+            "questionId": "q3",
             "answer": "80",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "A car travels at 40 km/h for 4 hours. How many kilometers does it travel?",
+            "question": "A car travels 90 km in 1.5 hours. What is its speed in km/h?",
             "topic": "Word Problems - Time Speed Distance",
             "questionId": "q4",
-            "answer": "160",
+            "answer": "60",
+            "userAnswer": null
+        },
+        {
+            "type": "userInput",
+            "question": "A bus travels at 75 km/h and covers 225 km. How many hours did it travel?",
+            "topic": "Word Problems - Time Speed Distance",
+            "questionId": "q5",
+            "answer": "3",
+            "userAnswer": null
+        },
+        {
+            "type": "userInput",
+            "question": "A cyclist travels at 32 km/h for 2.25 hours. How many kilometers does he travel?",
+            "topic": "Word Problems - Time Speed Distance",
+            "questionId": "q6",
+            "answer": "72",
+            "userAnswer": null
+        },
+        {
+            "type": "userInput",
+            "question": "A train travels 240 km at 80 km/h. How many hours does the journey take?",
+            "topic": "Word Problems - Time Speed Distance",
+            "questionId": "q7",
+            "answer": "3",
+            "userAnswer": null
+        },
+        {
+            "type": "userInput",
+            "question": "A runner moves at 12 km/h for 1.75 hours. How many kilometers does he run?",
+            "topic": "Word Problems - Time Speed Distance",
+            "questionId": "q8",
+            "answer": "21",
+            "userAnswer": null
+        },
+        {
+            "type": "userInput",
+            "question": "A car travels 180 km in 2.25 hours. What is its speed?",
+            "topic": "Word Problems - Time Speed Distance",
+            "questionId": "q9",
+            "answer": "80",
+            "userAnswer": null
+        },
+        {
+            "type": "userInput",
+            "question": "A van travels at 68 km/h for 1.5 hours. How many kilometers does it travel?",
+            "topic": "Word Problems - Time Speed Distance",
+            "questionId": "q10",
+            "answer": "102",
             "userAnswer": null
         }
     ],
@@ -952,82 +832,82 @@ export default {
     "q6": [
         {
             "type": "userInput",
-            "question": "Solve for x: 5x + 4 = 64",
+            "question": "Solve for x: 7x - 5 = 3x + 27",
             "topic": "Linear Equations",
-            "questionId": "q6",
-            "answer": "12",
-            "userAnswer": null
-        },
-        {
-            "type": "userInput",
-            "question": "Solve for x: 10x + 14 = 84",
-            "topic": "Linear Equations",
-            "questionId": "q6",
-            "answer": "7",
-            "userAnswer": null
-        },
-        {
-            "type": "userInput",
-            "question": "Solve for x: 4x + 8 = 52",
-            "topic": "Linear Equations",
-            "questionId": "q6",
-            "answer": "11",
-            "userAnswer": null
-        },
-        {
-            "type": "userInput",
-            "question": "Solve for x: 4x + 6 = 66",
-            "topic": "Linear Equations",
-            "questionId": "q6",
-            "answer": "15",
-            "userAnswer": null
-        },
-        {
-            "type": "userInput",
-            "question": "Solve for x: 2x + 6 = 22",
-            "topic": "Linear Equations",
-            "questionId": "q6",
+            "questionId": "q1",
             "answer": "8",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Solve for x: 7x + 14 = 105",
+            "question": "Solve for x: 6(x - 3) + 2 = 2x",
             "topic": "Linear Equations",
-            "questionId": "q6",
-            "answer": "13",
-            "userAnswer": null
-        },
-        {
-            "type": "userInput",
-            "question": "Solve for x: 5x + 9 = 79",
-            "topic": "Linear Equations",
-            "questionId": "q6",
-            "answer": "14",
-            "userAnswer": null
-        },
-        {
-            "type": "userInput",
-            "question": "Solve for x: 3x + 13 = 25",
-            "topic": "Linear Equations",
-            "questionId": "q6",
+            "questionId": "q2",
             "answer": "4",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Solve for x: 2x + 16 = 46",
+            "question": "Solve for x: (4x + 8) / 2 = 3x - 1",
             "topic": "Linear Equations",
-            "questionId": "q6",
-            "answer": "15",
+            "questionId": "q3",
+            "answer": "5",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Solve for x: 5x + 15 = 40",
+            "question": "Solve for x: 5(x + 2) - 3 = 2(2x + 7)",
+            "topic": "Linear Equations",
+            "questionId": "q4",
+            "answer": "7",
+            "userAnswer": null
+        },
+        {
+            "type": "userInput",
+            "question": "Solve for x: 9x - 4 = 5(2x - 3)",
+            "topic": "Linear Equations",
+            "questionId": "q5",
+            "answer": "11",
+            "userAnswer": null
+        },
+        {
+            "type": "userInput",
+            "question": "Solve for x: 3(2x - 5) + 4 = x + 19",
             "topic": "Linear Equations",
             "questionId": "q6",
-            "answer": "5",
+            "answer": "6",
+            "userAnswer": null
+        },
+        {
+            "type": "userInput",
+            "question": "Solve for x: 4(x + 7) = 3(x + 11) + 1",
+            "topic": "Linear Equations",
+            "questionId": "q7",
+            "answer": "6",
+            "userAnswer": null
+        },
+        {
+            "type": "userInput",
+            "question": "Solve for x: 2(3x + 4) - (x - 5) = 4x + 9",
+            "topic": "Linear Equations",
+            "questionId": "q8",
+            "answer": "-4",
+            "userAnswer": null
+        },
+        {
+            "type": "userInput",
+            "question": "Solve for x: (7x - 9) / 3 = 2x + 1",
+            "topic": "Linear Equations",
+            "questionId": "q9",
+            "answer": "12",
+            "userAnswer": null
+        },
+        {
+            "type": "userInput",
+            "question": "Solve for x: (5x + 1) / 4 + 3 = x",
+            "topic": "Linear Equations",
+            "questionId": "q10",
+            "answer": "-13",
             "userAnswer": null
         }
     ],
@@ -1296,82 +1176,82 @@ export default {
     "q8": [
         {
             "type": "userInput",
-            "question": "Evaluate: 3^2",
+            "question": "Evaluate: 12^2",
             "topic": "Exponents and Powers",
-            "questionId": "q8",
-            "answer": "9",
+            "questionId": "q1",
+            "answer": "144",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Evaluate: 10^2",
+            "question": "Evaluate: 15^2",
             "topic": "Exponents and Powers",
-            "questionId": "q8",
-            "answer": "100",
+            "questionId": "q2",
+            "answer": "225",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Evaluate: 3^2",
+            "question": "Evaluate: (-7)^2",
             "topic": "Exponents and Powers",
-            "questionId": "q8",
-            "answer": "9",
+            "questionId": "q3",
+            "answer": "49",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Evaluate: 10^2",
+            "question": "Evaluate: (-4)^3",
             "topic": "Exponents and Powers",
-            "questionId": "q8",
-            "answer": "100",
+            "questionId": "q4",
+            "answer": "-64",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Evaluate: 10^4",
+            "question": "Evaluate: 0.5^2",
             "topic": "Exponents and Powers",
-            "questionId": "q8",
-            "answer": "10000",
+            "questionId": "q5",
+            "answer": "0.25",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Evaluate: 5^3",
+            "question": "Evaluate: 20^2",
             "topic": "Exponents and Powers",
-            "questionId": "q8",
-            "answer": "125",
+            "questionId": "q6",
+            "answer": "400",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Evaluate: 10^4",
+            "question": "Evaluate: 2^8",
             "topic": "Exponents and Powers",
-            "questionId": "q8",
-            "answer": "10000",
+            "questionId": "q7",
+            "answer": "256",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Evaluate: 10^2",
+            "question": "Evaluate: 3^4",
             "topic": "Exponents and Powers",
             "questionId": "q8",
-            "answer": "100",
+            "answer": "81",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Evaluate: 10^3",
+            "question": "Evaluate: (-2)^5",
             "topic": "Exponents and Powers",
-            "questionId": "q8",
-            "answer": "1000",
+            "questionId": "q9",
+            "answer": "-32",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Evaluate: 5^2",
+            "question": "Evaluate: (3/2)^2",
             "topic": "Exponents and Powers",
-            "questionId": "q8",
-            "answer": "25",
+            "questionId": "q10",
+            "answer": "2.25",
             "userAnswer": null
         }
     ],
@@ -2410,82 +2290,82 @@ export default {
     "q15": [
         {
             "type": "userInput",
-            "question": "Find the mean of the numbers: 37, 17, 44, 24",
+            "question": "Find the mean of the numbers: 32, 45, 28, 51, 39",
             "topic": "Statistics - Mean",
-            "questionId": "q15",
-            "answer": "30.5",
+            "questionId": "q1",
+            "answer": "39",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Find the mean of the numbers: 19, 27, 14, 13",
+            "question": "Find the mean of the numbers: 18, 27, 36, 41, 23",
             "topic": "Statistics - Mean",
-            "questionId": "q15",
-            "answer": "18.25",
+            "questionId": "q2",
+            "answer": "29",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Find the mean of the numbers: 20, 29, 48, 46",
+            "question": "Find the mean of the numbers: 54, 29, 48, 37, 26",
             "topic": "Statistics - Mean",
-            "questionId": "q15",
-            "answer": "35.75",
+            "questionId": "q3",
+            "answer": "38.8",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Find the mean of the numbers: 28, 38, 17, 39",
+            "question": "Find the mean of the numbers: 47, 33, 59, 21, 38, 42",
             "topic": "Statistics - Mean",
-            "questionId": "q15",
-            "answer": "30.5",
+            "questionId": "q4",
+            "answer": "40",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Find the mean of the numbers: 29, 35, 27, 42",
+            "question": "Find the mean of the numbers: 26, 49, 58, 33, 41",
             "topic": "Statistics - Mean",
-            "questionId": "q15",
-            "answer": "33.25",
+            "questionId": "q5",
+            "answer": "41.4",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Find the mean of the numbers: 44, 41, 38, 15",
+            "question": "Find the mean of the numbers: 57, 18, 42, 39, 28",
             "topic": "Statistics - Mean",
-            "questionId": "q15",
-            "answer": "34.5",
+            "questionId": "q6",
+            "answer": "36.8",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Find the mean of the numbers: 48, 12, 37, 30",
+            "question": "Find the mean of the numbers: 61, 24, 35, 47, 52",
             "topic": "Statistics - Mean",
-            "questionId": "q15",
-            "answer": "31.75",
+            "questionId": "q7",
+            "answer": "43.8",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Find the mean of the numbers: 48, 26, 11, 15",
+            "question": "Find the mean of the numbers: 39, 55, 27, 48, 31, 44",
             "topic": "Statistics - Mean",
-            "questionId": "q15",
-            "answer": "25",
+            "questionId": "q8",
+            "answer": "40.7",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Find the mean of the numbers: 24, 46, 47, 11",
+            "question": "Find the mean of the numbers: 52, 19, 33, 44, 61",
             "topic": "Statistics - Mean",
-            "questionId": "q15",
-            "answer": "32",
+            "questionId": "q9",
+            "answer": "41.8",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "Find the mean of the numbers: 27, 46, 12, 21",
+            "question": "Find the mean of the numbers: 45, 62, 31, 28, 57",
             "topic": "Statistics - Mean",
-            "questionId": "q15",
-            "answer": "26.5",
+            "questionId": "q10",
+            "answer": "44.6",
             "userAnswer": null
         }
     ],
@@ -3098,7 +2978,7 @@ export default {
     "q19": [
         {
             "type": "userInput",
-            "question": "Find the simple interest on \u20b92000 at 8% per annum for 2 years. (Use SI = PRT/100)",
+            "question": "Find the simple interest on \u20b92000 at 8% per annum for 2 years.",
             "topic": "Word Problems - Simple Interest",
             "questionId": "q19",
             "answer": "320",
@@ -3106,7 +2986,7 @@ export default {
         },
         {
             "type": "userInput",
-            "question": "Find the simple interest on \u20b92000 at 10% per annum for 3 years. (Use SI = PRT/100)",
+            "question": "Find the simple interest on \u20b92000 at 10% per annum for 3 years.",
             "topic": "Word Problems - Simple Interest",
             "questionId": "q19",
             "answer": "600",
@@ -3114,7 +2994,7 @@ export default {
         },
         {
             "type": "userInput",
-            "question": "Find the simple interest on \u20b92000 at 5% per annum for 3 years. (Use SI = PRT/100)",
+            "question": "Find the simple interest on \u20b92000 at 5% per annum for 3 years.",
             "topic": "Word Problems - Simple Interest",
             "questionId": "q19",
             "answer": "300",
@@ -3122,7 +3002,7 @@ export default {
         },
         {
             "type": "userInput",
-            "question": "Find the simple interest on \u20b91000 at 6% per annum for 2 years. (Use SI = PRT/100)",
+            "question": "Find the simple interest on \u20b91000 at 6% per annum for 2 years.",
             "topic": "Word Problems - Simple Interest",
             "questionId": "q19",
             "answer": "120",
@@ -3130,7 +3010,7 @@ export default {
         },
         {
             "type": "userInput",
-            "question": "Find the simple interest on \u20b92500 at 8% per annum for 2 years. (Use SI = PRT/100)",
+            "question": "Find the simple interest on \u20b92500 at 8% per annum for 2 years.",
             "topic": "Word Problems - Simple Interest",
             "questionId": "q19",
             "answer": "400",
@@ -3138,7 +3018,7 @@ export default {
         },
         {
             "type": "userInput",
-            "question": "Find the simple interest on \u20b92500 at 5% per annum for 3 years. (Use SI = PRT/100)",
+            "question": "Find the simple interest on \u20b92500 at 5% per annum for 3 years.",
             "topic": "Word Problems - Simple Interest",
             "questionId": "q19",
             "answer": "375",
@@ -3146,7 +3026,7 @@ export default {
         },
         {
             "type": "userInput",
-            "question": "Find the simple interest on \u20b91000 at 10% per annum for 3 years. (Use SI = PRT/100)",
+            "question": "Find the simple interest on \u20b91000 at 10% per annum for 3 years.",
             "topic": "Word Problems - Simple Interest",
             "questionId": "q19",
             "answer": "300",
@@ -3154,7 +3034,7 @@ export default {
         },
         {
             "type": "userInput",
-            "question": "Find the simple interest on \u20b92000 at 10% per annum for 4 years. (Use SI = PRT/100)",
+            "question": "Find the simple interest on \u20b92000 at 10% per annum for 4 years.",
             "topic": "Word Problems - Simple Interest",
             "questionId": "q19",
             "answer": "800",
@@ -3162,7 +3042,7 @@ export default {
         },
         {
             "type": "userInput",
-            "question": "Find the simple interest on \u20b92000 at 5% per annum for 4 years. (Use SI = PRT/100)",
+            "question": "Find the simple interest on \u20b92000 at 5% per annum for 4 years.",
             "topic": "Word Problems - Simple Interest",
             "questionId": "q19",
             "answer": "400",
@@ -3170,7 +3050,7 @@ export default {
         },
         {
             "type": "userInput",
-            "question": "Find the simple interest on \u20b91500 at 10% per annum for 2 years. (Use SI = PRT/100)",
+            "question": "Find the simple interest on \u20b91500 at 10% per annum for 2 years.",
             "topic": "Word Problems - Simple Interest",
             "questionId": "q19",
             "answer": "300",
@@ -3606,82 +3486,82 @@ export default {
     "q23": [
         {
             "type": "userInput",
-            "question": "A fruit seller has 16 apples. He buys 11 more and then sells 6. How many apples are left?",
+            "question": "A fruit seller has 28 apples. He buys 17 more, sells 12, and then buys 5 again. How many apples does he have now?",
             "topic": "Word Problems - Basic Operations",
-            "questionId": "q23",
-            "answer": "21",
+            "questionId": "q1",
+            "answer": "38",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "A fruit seller has 17 apples. He buys 11 more and then sells 5. How many apples are left?",
+            "question": "A fruit seller has 35 apples. He sells 9, buys 14 more, and then sells 8 again. How many apples remain?",
             "topic": "Word Problems - Basic Operations",
-            "questionId": "q23",
-            "answer": "23",
+            "questionId": "q2",
+            "answer": "32",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "A fruit seller has 24 apples. He buys 11 more and then sells 6. How many apples are left?",
+            "question": "A fruit seller begins with 22 apples. He buys 16 more, sells 7, then buys 3 more. How many apples are left?",
             "topic": "Word Problems - Basic Operations",
-            "questionId": "q23",
+            "questionId": "q3",
+            "answer": "34",
+            "userAnswer": null
+        },
+        {
+            "type": "userInput",
+            "question": "A fruit seller starts with 40 apples. He sells 18, buys 12, then sells 5. How many apples are with him now?",
+            "topic": "Word Problems - Basic Operations",
+            "questionId": "q4",
             "answer": "29",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "A fruit seller has 13 apples. He buys 10 more and then sells 6. How many apples are left?",
+            "question": "A fruit seller has 26 apples. He buys 9 more, sells 11, then buys 7. How many apples does he finally have?",
             "topic": "Word Problems - Basic Operations",
-            "questionId": "q23",
-            "answer": "17",
+            "questionId": "q5",
+            "answer": "31",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "A fruit seller has 20 apples. He buys 15 more and then sells 5. How many apples are left?",
+            "question": "A fruit seller has 19 apples. He buys 22 more, sells 15, then buys 4 again. How many apples are left?",
             "topic": "Word Problems - Basic Operations",
-            "questionId": "q23",
+            "questionId": "q6",
             "answer": "30",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "A fruit seller has 21 apples. He buys 7 more and then sells 8. How many apples are left?",
+            "question": "A fruit seller starts with 33 apples. He sells 12, buys 15, sells 6 more, then buys 5. How many apples does he have now?",
             "topic": "Word Problems - Basic Operations",
-            "questionId": "q23",
-            "answer": "20",
+            "questionId": "q7",
+            "answer": "35",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "A fruit seller has 25 apples. He buys 6 more and then sells 3. How many apples are left?",
+            "question": "A fruit seller has 27 apples. He buys 8, sells 10, buys 6 again, then sells 4. How many apples remain?",
             "topic": "Word Problems - Basic Operations",
-            "questionId": "q23",
-            "answer": "28",
+            "questionId": "q8",
+            "answer": "27",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "A fruit seller has 12 apples. He buys 6 more and then sells 6. How many apples are left?",
+            "question": "A fruit seller begins with 30 apples. He buys 10 more, sells 16, buys 3 again, and sells 5. How many apples does he have left?",
             "topic": "Word Problems - Basic Operations",
-            "questionId": "q23",
-            "answer": "12",
+            "questionId": "q9",
+            "answer": "22",
             "userAnswer": null
         },
         {
             "type": "userInput",
-            "question": "A fruit seller has 13 apples. He buys 10 more and then sells 4. How many apples are left?",
+            "question": "A fruit seller has 24 apples. He sells 7, buys 18 more, sells 9 again, and then buys 4. How many apples remain with him?",
             "topic": "Word Problems - Basic Operations",
-            "questionId": "q23",
-            "answer": "19",
-            "userAnswer": null
-        },
-        {
-            "type": "userInput",
-            "question": "A fruit seller has 11 apples. He buys 14 more and then sells 7. How many apples are left?",
-            "topic": "Word Problems - Basic Operations",
-            "questionId": "q23",
-            "answer": "18",
+            "questionId": "q10",
+            "answer": "30",
             "userAnswer": null
         }
     ],
